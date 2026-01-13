@@ -1,0 +1,27 @@
+========================================
+CONJUNTO DE ETIQUETAS (POS TAGS)
+========================================
+    
+
+Classe gramatical	Etiqueta
+Adjetivo	ADJ
+Advérbio conectivo subordinativo	ADV-KS
+Advérbio relativo subordinativo	ADV-KS-REL
+ARTIGO (def. Ou indef.)	ART
+Conjunção coordenativa	KC
+Conjunção subordinativa	KS
+Interjeição	IN
+Substantivo	N
+Substantivo próprio	NPROP
+Numeral	NUM
+Particípio	PCP
+Palavra denotativa	PDEN
+Preposição	PREP
+Pronome adjetivo	PROADJ
+Pronome conectivo subordinativo	PRO-KS
+Pronome pessoal	PROPESS
+Pronome relativo conectivo subordinativo	PRO-KS-REL
+Pronome substantivo	PROSUB
+Verbo	V
+Verbo auxiliar	VAUX
+Símbolo de moeda corrente	CUR
